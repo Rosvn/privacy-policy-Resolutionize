@@ -1,0 +1,5 @@
+Resolutionize Privacy Policy
+Resolutionize is a standalone visual enhancement tool. It operates entirely locally on your device.
+Data Collection: Resolutionize does not collect, store, or transmit any personal data, browsing history, user activity, or video content.
+Local Storage: The extension only uses Chrome's local storage API to remember your UI slider preferences (like sharpness levels). This data never leaves your device.
+Third Parties: We do not sell, trade, or otherwise transfer any information to outside parties because no information is ever collected.
